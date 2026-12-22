@@ -31,4 +31,5 @@ ResolveIQ is an experimental prototype and its AI-generated recommendations requ
 
 For privacy questions or requests, contact the developer through the ResolveIQ GitHub repository:
 
-https://github.com/adityajain001/ResolveIQ/issues
+https://github.com/adityajain001/ResolveIQ/issuescd /workspaces/ResolveIQ/ResolveIQ
+forge install list -e production
